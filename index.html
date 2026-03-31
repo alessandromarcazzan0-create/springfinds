@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Best Eyewear of Spring 2026 — SpringEyewearFinds</title>
+  <meta name="description" content="From oversized shields to delicate wire frames — our edit of the season's most covetable eyewear, plus expert tips on how to wear them." />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --warm-white: #FEFCF8;
+      --ink: #1A1610;
+      --muted: #7A7060;
+      --accent: #C8893A;
+      --accent-light: #F0D9B8;
+      --rule: #E0D8CC;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--warm-white);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      line-height: 1.75;
+      font-size: 17px;
+    }
+
+    /* ── HEADER ─────────────────────────────────── */
+    header {
+      border-bottom: 2px solid var(--ink);
+      padding: 24px clamp(20px, 6vw, 120px);
+      text-align: center;
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(22px, 4vw, 36px);
+      font-weight: 800;
+      letter-spacing: -.02em;
+      color: var(--ink);
+    }
+    .logo span { color: var(--accent); }
+    .tagline {
+      font-size: 12px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* ── WRAPPER ─────────────────────────────────── */
+    .page-wrap {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 56px clamp(20px, 5vw, 60px) 80px;
+    }
+
+    /* ── ARTICLE HEADER ──────────────────────────── */
+    .article-category {
+      font-size: 11px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .article-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+    .article-title em { font-style: italic; color: var(--accent); }
+
+    .article-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 16px;
+      padding: 18px 0;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 40px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .meta-author { font-weight: 600; color: var(--ink); }
+    .meta-dot { color: var(--rule); }
+
+    /* ── BODY ────────────────────────────────────── */
+    .article-body h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(20px, 3vw, 27px);
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 48px 0 14px;
+      color: var(--ink);
+    }
+    .article-body h2 em { font-style: italic; color: var(--accent); }
+
+    .article-body p { margin-bottom: 22px; color: #2A2620; }
+
+    .drop-cap::first-letter {
+      font-family: 'Playfair Display', serif;
+      font-size: 72px;
+      line-height: .82;
+      font-weight: 800;
+      color: var(--accent);
+      float: left;
+      margin: 8px 12px 0 0;
+    }
+
+    blockquote {
+      border-left: 3px solid var(--accent);
+      margin: 36px 0;
+      padding: 16px 28px;
+      background: var(--accent-light);
+      border-radius: 0 4px 4px 0;
+    }
+    blockquote p {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(17px, 2vw, 21px);
+      line-height: 1.5;
+      font-style: italic;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    /* ── HOW TO LIST ─────────────────────────────── */
+    .how-to-list { list-style: none; margin: 20px 0 32px; }
+    .how-to-list li {
+      display: flex;
+      gap: 18px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .how-to-list li:last-child { border-bottom: none; }
+    .step-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+      flex-shrink: 0;
+      width: 36px;
+      padding-top: 2px;
+    }
+    .step-text h4 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+    .step-text p { font-size: 14px; color: var(--muted); margin: 0; line-height: 1.6; }
+
+    /* ── DIVIDER ─────────────────────────────────── */
+    .divider { border: none; border-top: 1px solid var(--rule); margin: 48px 0; }
+
+    /* ── TAGS ────────────────────────────────────── */
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 40px; }
+    .tag {
+      background: var(--ink);
+      color: var(--warm-white);
+      font-size: 11px;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 2px;
+    }
+
+    /* ── FOOTER ──────────────────────────────────── */
+    footer {
+      border-top: 2px solid var(--ink);
+      padding: 28px clamp(20px, 6vw, 120px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .footer-logo span { color: var(--accent); }
+    .footer-copy { font-size: 12px; color: var(--muted); }
+
+    /* ── PROGRESS BAR ────────────────────────────── */
+    #progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      background: var(--accent);
+      width: 0%;
+      z-index: 999;
+      transition: width .1s linear;
+    }
+  </style>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">spring<span>eyewear</span>finds</div>
+  <div class="tagline">Your guide to the season's best frames</div>
+</header>
+
+<!-- ARTICLE -->
+<div class="page-wrap">
+  <article class="article-body">
+
+    <div class="article-category">Spring 2026 Edit · Sunglasses</div>
+
+    <h1 class="article-title">The Best Eyewear of Spring 2026 — <em>And Exactly How To Wear It</em></h1>
+
+    <div class="article-meta">
+      <span class="meta-author">Sophie Laurent</span>
+      <span class="meta-dot">·</span>
+      <span>Fashion &amp; Style Editor</span>
+      <span class="meta-dot">·</span>
+      <span>March 28, 2026</span>
+      <span class="meta-dot">·</span>
+      <span>12 min read</span>
+    </div>
+
+    <p class="drop-cap">Spring 2026 is shaping up to be one of the most exciting seasons for eyewear in recent memory. Designers are swinging between two poles — architectural oversized shields that command a room, and gossamer wire frames so delicate they almost disappear. What unites them is a shared conviction: sunglasses are no longer a seasonal accessory. They are the accessory. The one piece that can redefine an outfit, signal a mood, or quietly announce that you know exactly what you're doing.</p>
+
+    <p>From the runways of Valentino and Prada to the street-style energy of Copenhagen and Seoul, the eyewear stories of the season are varied, layered, and deeply wearable. We've sifted through the noise to bring you the definitive guide — the key shapes, the standout brands, the styling rules worth breaking, and the combinations that will make your spring wardrobe feel brand new.</p>
+
+    <h2>1. The <em>Oversize Shield</em>: Big, Bolder, Non-Negotiable</h2>
+
+    <p>If there is one shape that defines the energy of this season, it's the shield. Traced back to the Y2K moment but elevated with a 2026 refinement — cleaner edges, premium acetate in muted terracotta or cloudy grey-green, and hardware that whispers rather than shouts — the shield is having its most sophisticated moment yet.</p>
+
+    <p>Think Bottega Veneta's wraparound frames finished in their signature olive, or Kuboraum's matte black geometric shields that blur the line between eyewear and face sculpture. The key styling insight here is contrast: pair an oversized shield with something unexpectedly soft underneath — a floaty broderie anglaise dress, a relaxed linen blazer, or even a simple white tee tucked into tailored trousers. The frame does the talking; the rest of the outfit can breathe.</p>
+
+    <blockquote>
+      <p>"Eyewear in 2026 is about the face as canvas. The right pair of sunglasses doesn't complete a look — it redefines it entirely."</p>
+    </blockquote>
+
+    <h2>2. <em>Cat-Eye</em> Returns — Now With Sharper Intent</h2>
+
+    <p>The cat-eye never really left, but this season it returns with renewed conviction. Designers have sharpened the silhouette, elongating the outer corner to a near-architectural point, and paired this new geometry with unexpected color stories: translucent amber, smoked violet, and a striking warm caramel that flatters a remarkable range of skin tones.</p>
+
+    <p>The beauty of the updated cat-eye is its versatility. It works just as persuasively with a tailored suit as it does with a sundress and flat sandals. For maximum impact, style it with your hair pulled back — a loose chignon, a low ponytail, or even just a tucked-back ear — so the elongated frame gets the full stage it deserves.</p>
+
+    <h2>3. <em>Prada &amp; Valentino</em>: The Season's Must-Watch Houses</h2>
+
+    <p>Two houses stand out as the definitive references for eyewear this spring. Prada's collection leans into sculptural excess — frames that look as if they've been carved rather than assembled, with unusual proportions that somehow sit perfectly on the face. The brand's signature rigour is present, but there's a playfulness here that feels genuinely new.</p>
+
+    <p>Valentino, under its current creative direction, takes a different approach. The Spring/Summer 2026 collection leans into a studied romanticism, with oval and butterfly-adjacent frames in blush, cognac, and a deep aubergine that photographs extraordinarily well. These are pieces designed to be worn, not just owned.</p>
+
+    <h2>4. The Brands to Know <em>Beyond the Big Houses</em></h2>
+
+    <p>While Prada and Valentino rightly dominate the conversation, several under-the-radar labels are producing some of the most interesting eyewear of the season. Jacques Marie Mage continues its run of wildly detailed frames that feel like heirlooms-in-waiting. Kuboraum's Brutalist masks and shields have migrated from the avant-garde into the mainstream consciousness without losing an ounce of their edge. Miu Miu — perennially the younger, more impulsive sibling to Prada — delivers oversized cat-eyes and retro oval frames that have already been spotted on every style account worth following.</p>
+
+    <p>At a more accessible price point, Ace &amp; Tate's Spring 2026 drop features a surprisingly strong selection of tortoiseshell shields and tinted round frames that punch well above their weight. Warby Parker's seasonal edit, meanwhile, includes a beautifully proportioned keyhole-bridge oval frame in walnut and crystal that would look at home in any price bracket.</p>
+
+    <h2>5. Lens Trends: <em>What Colour Goes With What</em></h2>
+
+    <p><strong>Warm amber &amp; honey:</strong> The most universally flattering lens tint of the season. Works with earth-tone dressing — rust, camel, olive, cream. Ideal for the minimalist who still wants a point of interest.</p>
+
+    <p><strong>Smoked grey-green:</strong> A cooler, more contemporary option. Reads as effortlessly cool without the drama of pitch-black lenses. Best with navy, forest green, or crisp white.</p>
+
+    <p><strong>Pale rose gradient:</strong> The season's most romantic choice. Pairs naturally with dusty pinks, warm whites, and lavender. More directional than the others, but when it works, it truly works.</p>
+
+    <p><strong>Mirror lenses (gold &amp; silver):</strong> A recurring presence this season, most powerfully on shield frames. The mirror finish adds a futuristic quality that plays brilliantly against utilitarian or sport-influenced dressing.</p>
+
+    <h2>6. How To Wear It: <em>The Matching Formula</em></h2>
+
+    <p>Knowing which frames to buy is only half the equation. The other half is understanding how to build an outfit around them — or rather, how to let the eyewear set the tone and then dress accordingly. Here's the framework we return to every season:</p>
+
+    <ul class="how-to-list">
+      <li>
+        <div class="step-num">01</div>
+        <div class="step-text">
+          <h4>Match frame weight to outfit weight</h4>
+          <p>Heavy acetate frames demand fabrics with structure — tailoring, denim, or textured knits. Delicate wire frames belong with lightweight fabrics: silk, linen, or soft cotton jersey.</p>
+        </div>
+      </li>
+      <li>
+        <div class="step-num">02</div>
+        <div class="step-text">
+          <h4>Use lens tint as a colour anchor</h4>
+          <p>If your frames have a warm amber or honey tint, pull that tone into the rest of the look — a caramel leather bag, tan sandals, or an ochre linen shirt.</p>
+        </div>
+      </li>
+      <li>
+        <div class="step-num">03</div>
+        <div class="step-text">
+          <h4>Oversized frames, understated everything else</h4>
+          <p>When the sunglasses are the statement, let the outfit recede. A white linen shirt, straight-leg trousers, and simple slides provide the ideal neutral backdrop for a dramatic frame.</p>
+        </div>
+      </li>
+      <li>
+        <div class="step-num">04</div>
+        <div class="step-text">
+          <h4>Night-to-day tinted lenses</h4>
+          <p>Lightly tinted or gradient frames — especially in pale rose or blue-grey — have become fully acceptable after dark. Pair with a clean minimal suit or a silk slip dress for an effortlessly cool evening look.</p>
+        </div>
+      </li>
+      <li>
+        <div class="step-num">05</div>
+        <div class="step-text">
+          <h4>Bridge the gap with jewellery</h4>
+          <p>Frame metal and jewellery metal should align. Gold frames with gold jewellery, silver with silver. A small detail that registers subconsciously and takes any look from good to considered.</p>
+        </div>
+      </li>
+    </ul>
+
+    <hr class="divider" />
+
+    <div class="tags">
+      <span class="tag">Spring 2026</span>
+      <span class="tag">Sunglasses</span>
+      <span class="tag">Prada</span>
+      <span class="tag">Valentino</span>
+      <span class="tag">Cat-Eye</span>
+      <span class="tag">Style Guide</span>
+      <span class="tag">Eyewear Trends</span>
+    </div>
+
+  </article>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">spring<span>eyewear</span>finds</div>
+  <div class="footer-copy">© 2026 SpringEyewearFinds · All rights reserved</div>
+</footer>
+
+<script>
+  window.addEventListener('scroll', () => {
+    const doc = document.documentElement;
+    const scrollTop = doc.scrollTop || document.body.scrollTop;
+    const scrollHeight = doc.scrollHeight - doc.clientHeight;
+    const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+    document.getElementById('progress-bar').style.width = progress + '%';
+  });
+</script>
+
+</body>
+</html>
